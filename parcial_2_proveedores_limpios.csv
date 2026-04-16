@@ -1,0 +1,11 @@
+nit_proveedor,contacto,telefono,email,empresa,ciudad
+900111,Carlos Perez,3005551122,carlos@coop.com,CoopCafe,Bogota
+800222,Desconocido,3114445566,Sin registro,Insumos Panaderos,Medellin
+700333,Ana Rojas,0,ana@prado.com,Lacteos El Prado,Cali
+600444,Luis Gomez,3208889900,luis@sabana.com,Distribuidora Sabana,Chia
+500555,Desconocido,3157778899,Sin registro,Salsas y Especias,Bogota
+400666,Marta Diaz,3001112233,marta@empaques.com,Empaques de Carton,Barranquilla
+300777,Desconocido,0,ventas@granos.com,Granos y Cereales,Bucaramanga
+200888,Jorge Silva,3109998877,Sin registro,Bebidas Refrescantes,Bogota
+100999,Elena Castro,3204445566,elena@dulces.com,Dulces y Postres,Medellin
+999000,Desconocido,3112223344,frutas@cali.com,Frutas Frescas,Cali
